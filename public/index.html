@@ -8,12 +8,7 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
 
-/* Design tokens --------------------------------------------------------
-   Dark, professional SaaS-dashboard aesthetic. Not a reproduction of any
-   real bank's brand system — a generic, banking-adjacent dark palette
-   (deep navy ground, cool blue accent, amber/red for risk states) chosen
-   to feel at home in an internal analytics console.
-------------------------------------------------------------------------- */
+/* Design tokens */
 :root {
   --bg: #F4F6FA;
   --panel: #FFFFFF;
@@ -23,9 +18,9 @@
   --text: #101828;
   --muted: #5B6472;
   --muted-2: #8A93A3;
-  --accent: #1447E6;
-  --accent-dim: #E4ECFF;
-  --accent-text: #1447E6;
+  --accent: #A51B62;
+  --accent-dim: #FCE7F3;
+  --accent-text: #A51B62;
   --good: #0F7A56;
   --good-dim: #E3F7EF;
   --warn: #92600A;
@@ -35,11 +30,11 @@
   --tier-alta: #B42318;
   --tier-media: #92600A;
   --tier-baja: #5B6472;
-  --rail-bg: #1464A5;
-  --rail-panel: #1F7DC4;
-  --rail-line: #3D8FCE;
+  --rail-bg: #9D174D;
+  --rail-panel: #B21960;
+  --rail-line: #D75A92;
   --rail-text: #FFFFFF;
-  --rail-muted: #D6EAFB;
+  --rail-muted: #FCE7F3;
   --font-head: 'Inter', sans-serif;
   --font-body: 'IBM Plex Sans', sans-serif;
   --font-mono: 'IBM Plex Sans', sans-serif;
@@ -69,14 +64,14 @@ input, select, textarea { font-family: inherit; }
   padding: 22px 14px; position: sticky; top: 0; height: 100vh; overflow-y: auto;
 }
 .rail-brand { font-family: var(--font-head); font-weight: 700; font-size: 16px; color: var(--rail-text); display:flex; align-items:center; gap:8px; }
-.rail-brand .dot-logo { width: 9px; height: 9px; border-radius: 3px; background: var(--accent); display:inline-block; }
+.rail-brand .dot-logo { width: 9px; height: 9px; border-radius: 3px; background: var(--rail-muted); display:inline-block; }
 .rail-sub { color: var(--rail-muted); font-size: 11.5px; margin: 4px 0 14px; line-height: 1.4; }
 .rail-badge {
   display: inline-flex; align-items: center; gap: 6px; background: var(--rail-panel); color: #FFFFFF;
   font-size: 11px; padding: 4px 8px; border-radius: 4px; margin-bottom: 6px;
 }
 .rail-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF; }
-.rail-badge.synthetic { background: #0E4C7D; color: #FFE7B0; }
+.rail-badge.synthetic { background: #79103C; color: #FFE7B0; }
 .rail-badge.synthetic::before { background: #FFE7B0; }
 .rail nav { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; }
 .rail nav button {
@@ -84,7 +79,7 @@ input, select, textarea { font-family: inherit; }
   padding: 9px 10px; border-radius: 6px; display: flex; align-items: center; gap: 9px;
 }
 .rail nav button:hover { background: var(--rail-panel); color: var(--rail-text); }
-.rail nav button.active { background: var(--rail-panel); color: var(--rail-text); box-shadow: inset 3px 0 0 var(--accent); }
+.rail nav button.active { background: var(--rail-panel); color: var(--rail-text); box-shadow: inset 3px 0 0 var(--rail-muted); }
 .rail nav button .n { width: 18px; height: 18px; border-radius: 5px; background: var(--rail-panel); display:inline-flex; align-items:center; justify-content:center; font-size: 10.5px; font-weight:700; color: var(--rail-muted); flex-shrink:0; }
 .rail nav button.active .n { background: var(--accent); color: #fff; }
 .rail-foot { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rail-line); color: var(--rail-muted); font-size: 10.8px; line-height: 1.5; }
@@ -136,7 +131,7 @@ tbody tr:hover { background: var(--panel-2); }
 .btn { all: unset; cursor: pointer; background: var(--accent); color: #fff; font-weight: 650; font-size: 12.8px; padding: 8px 14px; border-radius: 7px; display:inline-flex; align-items:center; gap:7px; }
 .btn:hover { filter: brightness(1.08); }
 .btn.secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--line-solid); }
-.btn.ai { background: linear-gradient(135deg, #6C5CE7, #4C8DFF); color: #fff; }
+.btn.ai { background: linear-gradient(135deg, #831843, #A51B62); color: #fff; }
 .btn:disabled { opacity: .55; cursor: default; }
 .btn.small { padding: 6px 11px; font-size: 11.8px; }
 
